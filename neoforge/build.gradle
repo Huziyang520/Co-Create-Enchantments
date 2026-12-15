@@ -32,7 +32,7 @@ neoForge {
 }
 
 dependencies {
-	implementation "com.huziyang520.merlinlib:merlinlib-neoforge-26.3:${merlinlib_version}"
+	implementation "com.huziyang520.merlinlib:merlinlib-neoforge-26.4:${merlinlib_version}"
 }
 
 def loaderAttribute = Attribute.of('io.github.mcgradleconventions.loader', String)
